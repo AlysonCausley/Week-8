@@ -1,0 +1,13 @@
+- name: Secure Playbook
+  hosts: localhost
+  gather_facts: no
+
+  vars_files:
+    secrets.yml
+
+tasks:
+- name: Display MySQL password
+debug:
+msg: "MySQL Password: {{ mysql_password }}"
+
+
